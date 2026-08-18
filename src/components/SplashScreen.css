@@ -1,0 +1,166 @@
+.splash-screen {
+    animation: splashExit 0.8s ease forwards;
+    animation-delay: 3.7s;
+  position: fixed;
+  inset: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  background: #030712;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 99999;
+
+  overflow: hidden;
+}
+
+.splash-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+
+
+.logoo{
+  width: 120px;
+  height: 120px;
+  opacity: 0;
+
+  
+
+  animation: logooReveal 0.9s ease forwards;
+   animation-delay: .5s;
+}
+
+@keyframes logooReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.splash-signature {
+  margin-top: 10px;
+
+  color: #087cff;
+
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+
+  font-size: clamp(45px, 7vw, 85px);
+
+  font-weight: 400;
+  
+
+  transform: rotate(-5deg);
+
+  text-shadow:
+    0 0 10px rgba(8, 124, 255, 0.4),
+    0 0 30px rgba(8, 124, 255, 0.2);
+
+  animation: signatureReveal 6s ease forwards;
+  animation-delay: 2.5s;
+
+  clip-path: inset(0 100% 0 0);
+}
+
+@keyframes signatureReveal {
+  0% {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  100% {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+
+
+.splash-title {
+  margin-top: 30px;
+
+  color: #8e9aae;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 5px;
+
+  opacity: 0;
+
+  animation: titleReveal 0.8s ease forwards;
+
+  animation-delay: 2.5s;
+}
+
+@keyframes titleReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.splash-line {
+  width: 0;
+
+  height: 2px;
+
+  margin-top: 25px;
+
+  background: #087cff;
+
+  box-shadow:
+    0 0 10px #087cff,
+    0 0 25px rgba(8, 124, 255, 0.5);
+
+  animation: lineReveal 0.8s ease forwards;
+
+  animation-delay: 3.5s;
+}
+
+@keyframes lineReveal {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 180px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .splash-signature {
+    font-size: 48px;
+  }
+
+  .splash-title {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .splash-line {
+    margin-top: 20px;
+  }
+}

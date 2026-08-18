@@ -1,0 +1,142 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  z-index: 1000;
+
+  background: rgba(1, 6, 20, 0.35);
+  border-bottom: 1px solid rgba(0, 119, 255, 0.12);
+}
+
+.nav-container {
+  width: 90%;
+  max-width: 1550px;
+  height: 100%;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+
+.logo {
+ width: 100px;
+ height: auto;
+}
+
+
+
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  position: relative;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  padding: 10px 0;
+
+  transition: color 0.3s ease;
+}
+.navbar.scrolled {
+  background: rgba(3, 7, 18, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(33, 34, 36, 0.301);
+}
+
+
+
+.nav-links a::after {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  width: 0;
+  height: 3px;
+
+  background: #087cff;
+
+  transition: width 0.3s ease;
+}
+
+
+.nav-links a:hover {
+  color: #087cff;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+
+.nav-links a.active {
+  color: #087cff;
+}
+
+.nav-links a.active::after {
+  width: 100%;
+}
+
+
+
+.talk-btn {
+  text-decoration: none;
+
+  padding: 16px 40px;
+
+  background: #087cff;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  border-radius: 40px;
+
+  box-shadow: 0 0 25px rgba(8, 124, 255, 0.25);
+
+  transition: all 0.3s ease;
+}
+
+.talk-btn:hover {
+  color: #0068dc;
+  background: white;
+  transition: 0.5s;
+
+  
+}
+
+
+@media (max-width: 900px) {
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .talk-btn {
+    padding: 12px 18px;
+    font-size: 12px;
+  }
+}

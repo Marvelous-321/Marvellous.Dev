@@ -1,0 +1,338 @@
+.projects-section {
+ 
+  min-height: 80vh;
+  background: #030711;
+  color: white;
+  padding: 100px 6%;
+  overflow: hidden;
+}
+
+.projects-container {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 45px;
+  margin-top: 60px;
+}
+
+.projects-label {
+  display: block;
+  color: #1683ff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+}
+
+.projects-label span {
+  font-size: 28px;
+  margin-right: 12px;
+}
+
+.projects-header h2 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+
+
+
+
+ 
+
+
+
+.projects-slider {
+  position: relative;
+  width: 100%;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+
+
+.project-card {
+  min-height: 570px;
+
+  background: rgba(7, 18, 31, 0.85);
+
+  border: 1px solid rgba(55, 140, 255, 0.22);
+
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  transition: 0.35s ease;
+}
+
+.project-card:hover {
+  border-color: white;
+  background: white;
+  color: #0068df;
+
+ 
+}
+.project-card:hover .project-info p{
+  color: #0068dfb0;
+}
+
+
+
+.project-image {
+  width: 100%;
+  height: 275px;
+
+  overflow: hidden;
+
+  background: #07111e;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.04);
+}
+
+
+
+.project-info {
+  padding: 30px 28px;
+}
+
+.project-info h3 {
+  margin: 0 0 22px;
+
+  font-size: 27px;
+  font-weight: 800;
+
+  letter-spacing: 0.5px;
+}
+
+.project-info p {
+  margin: 0;
+
+  max-width: 330px;
+
+  color: #aeb9c8;
+
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.project-link {
+  margin-top: 28px;
+
+  padding: 0;
+
+  border: none;
+  background: none;
+
+  color: #1683ff;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.project-link:hover {
+  color: #5ca9ff;
+  transform: translateX(5px);
+}
+
+
+
+.slider-arrow {
+  position: absolute;
+
+  top: 50%;
+
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(45, 132, 255, 0.25);
+
+  background: rgba(8, 22, 38, 0.9);
+
+  color: #9dc8ff;
+
+  font-size: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  z-index: 5;
+
+  transition: 0.3s ease;
+}
+
+.slider-arrow:hover {
+  background: #087cff;
+  color: white;
+
+  border-color: #087cff;
+
+  transform: scale(1.08);
+}
+
+.left-arrow {
+  left: -70px;
+}
+
+.right-arrow {
+  right: -70px;
+}
+
+
+
+.project-dots {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 35px;
+}
+
+.project-dot {
+  width: 10px;
+  height: 10px;
+
+  padding: 0;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #667080;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.project-dot.active {
+  background: #087cff;
+
+  transform: scale(1.15);
+
+  box-shadow: 0 0 12px rgba(8, 124, 255, 0.7);
+}
+
+
+@media (max-width: 1100px) {
+  .projects-section {
+    padding: 80px 5%;
+  }
+
+  .projects-grid {
+    gap: 18px;
+  }
+
+  .project-card {
+    min-height: 520px;
+  }
+
+  .project-image {
+    height: 230px;
+  }
+
+  .project-info {
+    padding: 25px 22px;
+  }
+
+  .project-info h3 {
+    font-size: 22px;
+  }
+
+  .project-info p {
+    font-size: 15px;
+  }
+
+  .left-arrow {
+    left: -25px;
+  }
+
+  .right-arrow {
+    right: -25px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .projects-section {
+    padding: 70px 20px;
+  }
+
+  .projects-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .projects-header h2 {
+    font-size: 36px;
+  }
+
+  .view-all-btn {
+    padding: 14px 22px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    min-height: auto;
+  }
+
+  .project-image {
+    height: 240px;
+  }
+
+  .slider-arrow {
+    width: 42px;
+    height: 42px;
+    font-size: 22px;
+  }
+
+  .left-arrow {
+    left: 8px;
+  }
+
+  .right-arrow {
+    right: 8px;
+  }
+}

@@ -1,0 +1,833 @@
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-page {
+  min-height: 100vh;
+  background: #020711;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  padding: 100px 5%;
+}
+
+
+/* =========================
+   BACKGROUND GLOW
+========================= */
+
+.contact-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(120px);
+}
+
+.contact-glow-one {
+  width: 500px;
+  height: 500px;
+  right: -250px;
+  top: 5%;
+  background: rgba(0, 102, 255, 0.13);
+}
+
+.contact-glow-two {
+  width: 350px;
+  height: 350px;
+  left: -220px;
+  bottom: -100px;
+  background: rgba(0, 102, 255, 0.08);
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.contact-features {
+  display: flex;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1100px;
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+}
+
+.contact-feature {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  text-align: center;
+  align-items: center;
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.contact-container {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+  grid-template-columns: 1.5fr 1.8fr;
+  gap: 55px;
+  align-items: start;
+}
+
+
+/* =========================
+   INTRO
+========================= */
+
+.contact-intro h1 {
+  margin: 0;
+  font-size: clamp(55px, 5vw, 82px);
+  line-height: 0.98;
+  font-weight: 900;
+  letter-spacing: -3px;
+  margin-top: 60px;
+}
+
+.contact-intro h1 span {
+  display: block;
+  color: #087cff;
+  margin-top: 10px;
+}
+
+.contact-description {
+  max-width: 530px;
+  margin-top: 30px;
+  color: #b7c2d2;
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+
+/* =========================
+   QUICK ACTIONS
+========================= */
+
+.contact-quick-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.quick-contact {
+  min-height: 68px;
+  padding: 12px 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  border: 1px solid rgba(0, 124, 255, 0.5);
+  border-radius: 8px;
+
+  background: rgba(3, 12, 28, 0.55);
+  color: white;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.quick-contact:hover {
+  background: rgba(0, 124, 255, 0.08);
+  border-color: #087cff;
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px rgba(0, 124, 255, 0.15);
+}
+
+.quick-icon {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 5px;
+  background: #087cff;
+  color: white;
+  font-size: 19px;
+}
+
+.quick-contact h3 {
+  margin: 0 0 3px;
+  font-size: 17px;
+}
+
+.quick-contact p {
+  margin: 0;
+  color: #8896a9;
+  font-size: 15px;
+}
+
+.quick-arrow {
+  margin-left: auto;
+  color: #087cff;
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.quick-contact:hover .quick-arrow {
+  transform: translateX(4px);
+  color: white;
+}
+
+
+/* =========================
+   CONTACT INFO
+========================= */
+
+.contact-info {
+  position: relative;
+  margin-top: 48px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  padding-left: 30px;
+}
+
+.info-line {
+  position: absolute;
+  left: 4px;
+  top: 5px;
+  bottom: 5px;
+
+  width: 1px;
+
+  background: rgba(0, 124, 255, 0.45);
+  box-shadow: 0 0 8px rgba(0, 124, 255, 0.3);
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+.contact-info-item::before {
+  content: "";
+
+  position: absolute;
+  left: -30px;
+
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #087cff;
+  box-shadow: 0 0 10px #087cff;
+}
+
+.info-icon {
+  width: 25px;
+  color: #087cff;
+  font-size: 20px;
+}
+
+.contact-info-item span {
+  display: block;
+  margin-bottom: 4px;
+
+  color: #087cff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.contact-info-item p {
+  margin: 0;
+  color: #d3dbe7;
+  font-size: 17px;
+}
+
+
+/* =========================
+   DECORATION
+========================= */
+
+.contact-decoration {
+  margin-left: 75%;
+
+  display: flex;
+  flex-direction: column;
+
+  width: max-content;
+
+  color: #087cff;
+
+  font-family: "Brush Script MT", "Segoe Script", cursive;
+
+  font-size: 30px;
+  font-style: italic;
+  line-height: 0.95;
+
+  transform: rotate(-15deg);
+
+  opacity: 0.85;
+}
+
+.contact-decoration span:nth-child(2) {
+  margin-left: 10px;
+}
+
+.contact-decoration span:nth-child(3) {
+  margin-left: -5px;
+}
+
+.contact-decoration span:nth-child(4) {
+  margin-left: 10px;
+}
+
+
+/* =========================
+   FORM WRAPPER
+========================= */
+
+.contact-form-wrapper {
+  padding: 42px;
+
+  border: 1px solid rgba(0, 124, 255, 0.55);
+  border-radius: 15px;
+
+  margin-top: 70px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(5, 17, 38, 0.8),
+      rgba(2, 9, 20, 0.75)
+    );
+
+  box-shadow:
+    0 0 40px rgba(0, 124, 255, 0.05),
+    inset 0 0 35px rgba(0, 124, 255, 0.025);
+}
+
+
+/* =========================
+   FORM HEADER
+========================= */
+
+.form-header p {
+  margin: 0 0 10px;
+
+  color: #087cff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.form-header h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.form-header span {
+  display: block;
+
+  margin-top: 10px;
+
+  color: #aab5c6;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.input-box,
+.textarea-box {
+  width: 100%;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  background: rgba(2, 10, 22, 0.7);
+
+  border: 1px solid rgba(40, 130, 255, 0.35);
+  border-radius: 7px;
+
+  color: #8da3bf;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.input-box {
+  height: 55px;
+  padding: 0 16px;
+}
+
+.textarea-box {
+  min-height: 175px;
+  padding: 15px;
+  align-items: flex-start;
+}
+
+.input-box:focus-within,
+.textarea-box:focus-within {
+  border-color: #087cff;
+
+  background: rgba(4, 15, 32, 0.9);
+
+  box-shadow: 0 0 20px rgba(0, 124, 255, 0.08);
+}
+
+.input-box svg,
+.textarea-box svg {
+  color: #8da3bf;
+  flex-shrink: 0;
+  transition: color 0.3s ease;
+}
+
+.input-box:focus-within svg,
+.textarea-box:focus-within svg {
+  color: #087cff;
+}
+
+.input-box input,
+.input-box select,
+.textarea-box textarea {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: white;
+
+  font-family: inherit;
+  font-size: 17px;
+}
+
+.input-box input::placeholder,
+.textarea-box textarea::placeholder {
+  color: #64748b;
+}
+
+.input-box select {
+  cursor: pointer;
+  appearance: none;
+}
+
+.input-box select option {
+  background: #071426;
+  color: white;
+}
+
+.textarea-box textarea {
+  min-height: 135px;
+  resize: vertical;
+}
+
+
+/* =========================
+   FORM STATUS MESSAGE
+========================= */
+
+.form-status {
+  width: 100%;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 15px 18px;
+
+  border-radius: 10px;
+
+  border: 1px solid;
+
+  backdrop-filter: blur(10px);
+
+  animation: statusGlow 2s ease-in-out infinite alternate;
+}
+
+
+/* Status icon */
+
+.status-icon {
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  font-size: 20px;
+  font-weight: 800;
+}
+
+
+/* Status text */
+
+.form-status strong {
+  display: block;
+
+  font-size: 15px;
+
+  margin-bottom: 3px;
+}
+
+.form-status p {
+  margin: 0;
+
+  font-size: 13px;
+
+  line-height: 1.4;
+}
+
+
+/* =========================
+   SENDING
+========================= */
+
+.form-status.sending {
+  border-color: rgba(8, 124, 255, 0.45);
+
+  background: rgba(8, 124, 255, 0.08);
+
+  color: #dbeafe;
+}
+
+.form-status.sending .status-icon {
+  color: #087cff;
+
+  background: rgba(8, 124, 255, 0.12);
+
+  animation: spin 1s linear infinite;
+}
+
+.form-status.sending p {
+  color: #8da3bf;
+}
+
+
+/* =========================
+   SUCCESS
+========================= */
+
+.form-status.success {
+  border-color: rgba(34, 197, 94, 0.5);
+
+  background: rgba(34, 197, 94, 0.08);
+
+  color: #dcfce7;
+}
+
+.form-status.success .status-icon {
+  color: #22c55e;
+
+  background: rgba(34, 197, 94, 0.13);
+
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.2);
+}
+
+.form-status.success p {
+  color: #9bd6ae;
+}
+
+
+/* =========================
+   ERROR
+========================= */
+
+.form-status.error {
+  border-color: rgba(239, 68, 68, 0.5);
+
+  background: rgba(239, 68, 68, 0.08);
+
+  color: #fee2e2;
+}
+
+.form-status.error .status-icon {
+  color: #ef4444;
+
+  background: rgba(239, 68, 68, 0.13);
+
+  box-shadow: 0 0 15px rgba(239, 68, 68, 0.2);
+}
+
+.form-status.error p {
+  color: #e5a1a1;
+}
+
+
+/* =========================
+   STATUS ANIMATIONS
+========================= */
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes statusGlow {
+  from {
+    box-shadow: 0 0 8px rgba(8, 124, 255, 0.03);
+  }
+
+  to {
+    box-shadow: 0 0 20px rgba(8, 124, 255, 0.08);
+  }
+}
+
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+.contact-submit {
+  width: 100%;
+  height: 60px;
+
+  border: none;
+  border-radius: 6px;
+
+  background: #087cff;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 13px;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+
+  cursor: pointer;
+}
+
+.contact-submit:hover {
+  color: #0c7ae0;
+  background-color: white;
+}
+
+
+/* =========================
+   FEATURE ICON
+========================= */
+
+.feature-icon {
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(0, 124, 255, 0.6);
+
+  border-radius: 50%;
+
+  color: #087cff;
+
+  background: rgba(0, 124, 255, 0.08);
+
+  box-shadow: 0 0 20px rgba(0, 124, 255, 0.08);
+
+  font-size: 19px;
+
+  margin-bottom: 10px;
+}
+
+.contact-feature h3 {
+  margin: 0 0 7px;
+  margin-top: 15px;
+
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.contact-feature p {
+  margin: 0;
+
+  color: #a9b5c7;
+
+  font-size: 15px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1200px) {
+
+  .contact-container {
+    grid-template-columns: 1fr 1.2fr;
+  }
+
+}
+
+
+/* =========================
+   MOBILE / TABLET
+========================= */
+
+@media (max-width: 800px) {
+
+  .contact-page {
+    padding: 80px 5%;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+  .contact-intro h1 {
+    font-size: 58px;
+  }
+
+  .contact-form-wrapper {
+    padding: 30px 25px;
+  }
+
+  .contact-features {
+    display: flex;
+
+    padding-top: 0;
+
+    flex-direction: row;
+
+    gap: 20px;
+  }
+
+  .contact-feature {
+    flex: 1;
+  }
+
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .contact-page {
+    padding: 70px 5%;
+  }
+
+  .contact-intro h1 {
+    font-size: 45px;
+    letter-spacing: -2px;
+  }
+
+  .contact-description {
+    font-size: 16px;
+  }
+
+  .contact-quick-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form-wrapper {
+    padding: 25px 18px;
+  }
+
+  .form-header h2 {
+    font-size: 23px;
+  }
+
+  .form-header span {
+    font-size: 13px;
+  }
+
+  .contact-features {
+    flex-direction: column;
+  }
+
+  .contact-decoration {
+    display: none;
+  }
+
+  .contact-info-item p {
+    font-size: 13px;
+  }
+
+  /* Status message on small screens */
+  .form-status {
+    padding: 13px 14px;
+    gap: 11px;
+  }
+
+  .status-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 17px;
+  }
+
+  .form-status strong {
+    font-size: 14px;
+  }
+
+  .form-status p {
+    font-size: 12px;
+  }
+
+}
