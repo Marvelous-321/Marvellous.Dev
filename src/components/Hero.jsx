@@ -30,11 +30,11 @@ function Hero() {
         <FaLinkedin/>
         </a>
 
-        <a href="https://www.instagram.com/mshuri/" aria-label="Instagram">
+        <a href="https://www.instagram.com/" aria-label="Instagram">
           <FaInstagram/>
         </a>
 
-        <a href="https://x.com/GimbaMarve15162" aria-label="Dribbble">
+        <a href="https://x.com" aria-label="Dribbble">
           <FaXTwitter/>
         </a>
 
